@@ -154,7 +154,7 @@ As an API endpoint: Yes. Save the deposit list as an endpoint in Cotlet and call
 
 #### Can ChatGPT or Claude handle a last-minute cancellation and a new deposit in Tattoodo Books?
 
-Partly. Cotlet does not take payments. With Cotlet, your agent lists this month's cancelled appointments in Tattoodo Books with the deposit paid and drafts a note about the new deposit for rebooking. Nothing is sent until you say yes.
+Partly. Cotlet does not take payments, so the new deposit itself is not charged by it. With Cotlet, your agent lists this month's cancelled appointments in Tattoodo Books with the deposit paid and sends each client a note about the new deposit for rebooking. Nothing is sent until you say yes.
 
 Ask your agent: "For every cancelled Tattoodo Books appointment this month show the deposit paid and draft a note about the new deposit for rebooking."
 
